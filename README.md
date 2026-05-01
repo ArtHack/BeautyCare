@@ -1,114 +1,116 @@
-📱 Personalized Cosmetics Recommendation App
+📱 Приложение для персонализированных рекомендаций по косметике
 
-🚀 Product Overview
+🚀 Обзор продукта
 
-A mobile application designed to automatically select personalized skincare routines based on user characteristics and calculate the real cost of a full treatment course.
+Мобильное приложение, разработанное для автоматического подбора персонализированных программ ухода за кожей на основе характеристик пользователя и расчета реальной стоимости полного курса лечения.
 
-![App Preview](Docs/screenshots/preview.png)
-![Onboarding](Docs/screenshots/onboarding.png)
+## ✨ Ключевые особенности
+- Персонализированные рекомендации по уходу за кожей
+- Фильтрация по составу ингредиентов
+- Расчет полной стоимости процедуры
+- Оптимизированные программы ухода на основе профиля пользователя
 
-## ✨ Key Features
-- Personalized skincare recommendations
-- Ingredient-aware filtering
-- Full treatment cost calculation
-- Optimized routines based on user profile
+## 🧠 Как это работает
+1. Пользователь проходит регистрацию
+2. Система анализирует профиль кожи
+3. Генерирует персонализированную программу ухода
+4. Рассчитывает реальную стоимость использования
 
-## 🧠 How It Works
-1. User completes onboarding
-2. System analyzes skin profile
-3. Generates personalized routine
-4. Calculates real cost of usage
 
-## 📊 Example
-| Product | Volume | Usage/day | Days | Needed | Cost |
-|-------- |--------|-----------|------|--------|------|
-| Cream   | 50ml   | 2ml       | 30   | 2 pcs  | $40  |
+182
+## 📊 Пример
+| Продукт |  Объём | Объём в день | Дней | Количество |  Стоимость  |
+|---------|--------|--------------|------|------------|-------------|
+|   Крем  |  50 мл |     2 мл     |  30  |    2 шт    | 1500 рублей |
 
-## 🏗 Architecture
-Clean Architecture + MVVM
-This product combines:
+## 🏗 Архитектура
+Clean Architecture  + MVVM
+Этот продукт сочетает в себе:
 
-* Smart recommendation logic
-* Transparent cost calculation
-* Simple and intuitive user experience
-
-⸻
-
-🎯 Value Proposition
-
-Most users:
-
-* Buy products blindly
-* Overspend on ineffective routines
-* Don’t understand real treatment costs
-
-✅ Our Solution
-
-* Personalized skincare selection
-* Ingredient-aware filtering (allergies, concerns)
-* Full course cost calculation
-* Optimized product combinations
+* Интеллектуальную логику рекомендаций
+* Прозрачный расчет стоимости
+* Простой и интуитивно понятный пользовательский интерфейс
 
 ⸻
 
-🧠 Core Features
+🎯 Коммерческое предложение
 
-1. User Profiling
+Большинство пользователей:
 
-Users complete a short onboarding:
+* Покупают продукты вслепую
+* Переплачивают за неэффективные процедуры
+* Не понимают реальную стоимость лечения
 
-* Skin type
-* Skin concerns
-* Allergies
-* Budget
+✅ Наше решение
 
-⸻
-
-2. Smart Recommendations
-
-Products are selected using rule-based logic:
-
-* Matches skin type
-* Targets user concerns
-* Excludes harmful ingredients
+* Персонализированный подбор средств по уходу за кожей
+* Фильтрация по ингредиентам (аллергии, проблемы)
+* Расчет стоимости полного курса
+* Оптимизированные комбинации продуктов
 
 ⸻
 
-3. Routine Builder
+🧠 Основные функции
 
-Users receive a structured skincare routine:
+1. Профилирование пользователя
 
-* Morning / Evening usage
-* Product combinations
-* Duration-based planning
+Пользователи проходят короткую процедуру регистрации:
 
-⸻
-
-4. Cost Calculation (Key Feature)
-
-The app calculates real cost of usage, not just product price.
-
-Example:
-
-* Cream: 50ml / 2ml per day
-* Duration: 30 days
-* Required: 2 units
-
-➡️ Total cost is automatically calculated
+* Тип кожи
+* Проблемы кожи
+* Аллергии
+* Бюджет
 
 ⸻
 
-📊 Example User Flow
+2. Интеллектуальные рекомендации
 
-1. User completes onboarding
-2. App analyzes profile
-3. Generates personalized product list
-4. Builds skincare routine
-5. Calculates full course cost
+Продукты выбираются с использованием логики на основе правил:
+
+* Соответствует типу кожи
+* Решает проблемы пользователя
+* Исключает вредные ингредиенты
 
 ⸻
 
-🏗️ Architecture (High-Level)
+3. Процедура Конструктор
+
+Пользователи получают структурированную программу ухода за кожей:
+
+* Использование утром/вечером
+* Комбинации продуктов
+* Планирование на основе продолжительности
+
+⸻
+
+4. Расчет стоимости (ключевая функция)
+
+Приложение рассчитывает реальную стоимость использования, а не только цену продукта.
+
+
+Пример:
+
+* Крем: 50 мл / 2 мл в день
+* Продолжительность: 30 дней
+* Требуется: 2 единицы
+
+➡️ Общая стоимость рассчитывается автоматически
+
+⸻
+
+📊 Пример пользовательского сценария
+
+1. Пользователь проходит регистрацию
+2. Приложение анализирует профиль
+3. Генерирует персонализированный список продуктов
+4. Составляет программу ухода за кожей
+5. Рассчитывает полную стоимость курса
+
+⸻
+
+🏗️ Архитектура (высокоуровневая)
+
+Уровень пользовательского интерфейса
 
 UI Layer
    ↓
@@ -120,75 +122,53 @@ Domain Logic
    ↓
 Data Layer (API / Database)
 
-Key Principles
+
+Ключевые принципы
 
 * Clean Architecture
-* Modular design
-* Scalable logic
-* Replaceable data sources
+* Модульная архитектура
+* Масштабируемость
+* Заменяемые источники данных
 
 ⸻
 
-⚙️ Automation
+⚙️ Автоматизация
 
-The system automates:
+Система автоматизирует:
 
-* Product filtering
-* Routine generation
-* Cost calculation
+* Фильтрацию продуктов
+* Генерацию программы ухода
+* Стоимость 
 
-No manual selection required.
-
-⸻
-
-📦 Future Potential
-
-* AI-based recommendations
-* Integration with cosmetic brands
-* Subscription-based routines
-* B2B solution for cosmetologists
+Ручной выбор не требуется.
 
 ⸻
 
-🎨 UI Direction
+📦 Перспективы на будущее
 
-The UI will be built based on:
-
-* Minimalistic design
-* Clean product cards
-* Clear cost breakdown
-* Fast interaction flow
+* Рекомендации на основе ИИ
+* Интеграция с косметическими брендами
+* Подписка на услуги
+* B2B-решение для косметологов
 
 ⸻
 
-💡 Why This Product Works
+🎨 Направление развития пользовательского интерфейса
 
-* Solves a real pain (wrong product choices)
-* Adds financial transparency
-* Easy to scale
-* Suitable for App Store launch
+Пользовательский интерфейс будет построен на основе:
 
-⸻
-
-📌 Summary
-
-This application is not just a product catalog.
-
-It is a decision-making tool that:
-
-* Guides users
-* Saves money
-* Builds trust
+* Минималистичного дизайна
+* Четких карточек товаров
+* Понятной разбивки стоимости
+* Быстрого взаимодействия
 
 ⸻
 
-📬 Next Steps
+💡 Почему этот продукт эффективен
 
-* Finalize UI based on these visuals
-* Implement core logic (recommendation + cost)
-* Connect database/API
-* Prepare App Store release
+* Решает реальную проблему (неправильный выбор товаров)
+* Обеспечивает финансовую прозрачность
+* Легко масштабируется
+* Подходит для запуска в App Store
 
 ⸻
-
-Ready for rapid MVP development and client demonstration.
